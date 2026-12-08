@@ -4,14 +4,15 @@ Build a Simon Says memory game with an Arduino Nano. Watch the lights, listen to
 
 ## Pick your level
 
-| Sketch | What you do |
-|---|---|
-| [Wiring Test](Level_0_WiringTest/Level_0_WiringTest.ino) | Start here to check your wiring. |
-| [Level 1: Build](Level_1_Build/Level_1_Build.ino) | Write the game yourself in five steps, with hints. |
-| [Level 2: Fix](Level_2_Fix/Level_2_Fix.ino) | Repair five things in a game that almost works. |
-| [Level 3: Play](Level_3_Play/Level_3_Play.ino) | Upload the finished game and customize it. |
+Every level makes the same game. Level 1 has the most coding and Level 3 has none. Run the [wiring test](#test-your-wiring) first.
 
-Stuck? Look at the same function in a higher level.
+| Level | What you do |
+|---|---|
+| [Level 1: Most Coding](Level_1_MostCoding/README.md) | Write the main parts of the game in five steps. |
+| [Level 2: Some Coding](Level_2_SomeCoding/README.md) | Fill in nine blanks. |
+| [Level 3: No Coding](Level_3_NoCoding/README.md) | Upload the finished game and change its settings. |
+
+Stuck? Look at the same function in the next level.
 
 ## Parts
 
@@ -33,6 +34,20 @@ Stuck? Look at the same function in a higher level.
 - **Each button:** one leg → Nano pin. Diagonally opposite leg → GND.
 - **Piezo:** one leg (+) → D10. Other leg → GND.
 
+Buttons need no resistors because the Nano's built-in ones are used (`INPUT_PULLUP`). That means a button reads `LOW` when pressed and `HIGH` when not.
+
+## Test your wiring
+
+Upload the [Wiring Test](WiringTest/WiringTest.ino). All four lights blink once in order, with a tone. After that, holding a button lights its own LED.
+
+| Problem | Try this |
+|---|---|
+| LED never lights | Flip it around. Check its resistor and GND. |
+| LED on without pressing | Turn that button 90 degrees. |
+| Button does nothing | Check its GND wire. Use diagonal legs. |
+| Wrong LED lights | Two wires are swapped. |
+| No sound | Check the piezo is on D10 and GND. |
+
 ## Upload
 
 1. Download this repo (**Code > Download ZIP**) and unzip it.
@@ -42,10 +57,22 @@ Stuck? Look at the same function in a higher level.
 
 ## Make it yours
 
-In Levels 2 and 3, change the settings near the top of the sketch:
+Change the settings near the top of the sketch:
 
-- **Speed:** `START_SPEED`, `SPEED_STEP`, `FASTEST_SPEED`
-- **Tones:** `TONES`, `LOSE_TONE`
-- **Difficulty:** `START_LENGTH`, `WIN_LENGTH`, `TIME_LIMIT`
+| Setting | What it does |
+|---|---|
+| `TONES` | The note for each color (red, green, yellow, blue), in hertz. Bigger = higher. |
+| `LOSE_TONE` | The note when you lose |
+| `START_SPEED` | Length of each flash in the first round, in milliseconds. Smaller = faster. |
+| `SPEED_STEP` | How much faster each round gets (0 = never) |
+| `FASTEST_SPEED` | It never gets faster than this |
+| `START_LENGTH` | Colors in the first round |
+| `WIN_LENGTH` | Colors needed to win (up to 100) |
+| `TIME_LIMIT` | Milliseconds allowed per press |
 
-In Level 1, start with `TONES` and `flashTime`, then try the extra challenges in Step 5.
+**Notes:** C4 262, D4 294, E4 330, F4 349, G4 392, A4 440, B4 494, C5 523
+
+| Try | `START_SPEED` | `SPEED_STEP` | `START_LENGTH` | `WIN_LENGTH` | `TIME_LIMIT` |
+|---|---|---|---|---|---|
+| Easy | 800 | 0 | 1 | 6 | 10000 |
+| Extreme | 300 | 40 | 3 | 20 | 1500 |
