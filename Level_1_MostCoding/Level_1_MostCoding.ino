@@ -1,4 +1,4 @@
-// Simon Says - Level 1: Most Coding. Instructions are in README.md
+// Simon Says - Level 1: Most Coding
 
 const int STEP = 1;
 
@@ -137,7 +137,7 @@ void playGame() {
   while (playRound()) { }
 }
 
-// TESTS: no changes needed below
+// TESTS
 void loop() {
   if (STEP == 1) {
     for (int i = 0; i < 4; i++) {

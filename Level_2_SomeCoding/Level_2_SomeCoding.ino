@@ -1,6 +1,6 @@
-// Simon Says - Level 2: Some Coding. Instructions are in README.md
+// Simon Says - Level 2: Some Coding
 
-const int ____ = 0;   // leave this line alone
+const int ____ = 0;
 
 // SETTINGS
 const int TONES[4] = { 262, 330, 392, 523 };   // red, green, yellow, blue

@@ -1,4 +1,4 @@
-// Simon Says - Wiring Test: instructions are in ../README.md
+// Simon Says - Wiring Test
 
 const int LED_PINS[4]    = {  2,   3,     4,      5 };   // red, green, yellow, blue
 const int BUTTON_PINS[4] = {  6,   7,     8,      9 };

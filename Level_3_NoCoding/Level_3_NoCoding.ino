@@ -1,4 +1,4 @@
-// Simon Says - Level 3: No Coding. Instructions are in README.md
+// Simon Says - Level 3: No Coding
 
 // SETTINGS
 const int TONES[4] = { 262, 330, 392, 523 };   // red, green, yellow, blue

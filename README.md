@@ -1,18 +1,14 @@
 # Simon Says Workshop
 
-Build a Simon Says memory game with an Arduino Nano. Watch the lights, listen to the tones, and repeat the pattern as it grows.
+Build a Simon Says memory game with an Arduino Nano.
 
-## Pick your level
-
-Every level makes the same game. Level 1 has the most coding and Level 3 has none. Run the [wiring test](#test-your-wiring) first.
+## Levels
 
 | Level | What you do |
 |---|---|
 | [Level 1: Most Coding](Level_1_MostCoding/README.md) | Write the main parts of the game in five steps. |
 | [Level 2: Some Coding](Level_2_SomeCoding/README.md) | Fill in nine blanks. |
 | [Level 3: No Coding](Level_3_NoCoding/README.md) | Upload the finished game and change its settings. |
-
-Stuck? Look at the same function in the next level.
 
 ## Parts
 
@@ -34,11 +30,9 @@ Stuck? Look at the same function in the next level.
 - **Each button:** one leg → Nano pin. Diagonally opposite leg → GND.
 - **Piezo:** one leg (+) → D10. Other leg → GND.
 
-Buttons need no resistors because the Nano's built-in ones are used (`INPUT_PULLUP`). That means a button reads `LOW` when pressed and `HIGH` when not.
+## Wiring test
 
-## Test your wiring
-
-Upload the [Wiring Test](WiringTest/WiringTest.ino). All four lights blink once in order, with a tone. After that, holding a button lights its own LED.
+Upload the [Wiring Test](WiringTest/WiringTest.ino). All four lights blink once in order, with a tone. Holding a button lights its own LED.
 
 | Problem | Try this |
 |---|---|
@@ -55,9 +49,7 @@ Upload the [Wiring Test](WiringTest/WiringTest.ino). All four lights blink once 
 3. Choose **Tools > Board > Arduino Nano**, and pick your port under **Tools > Port**.
 4. Click **Upload**. If it fails, try **Tools > Processor > ATmega328P (Old Bootloader)**.
 
-## Make it yours
-
-Change the settings near the top of the sketch:
+## Settings
 
 | Setting | What it does |
 |---|---|
